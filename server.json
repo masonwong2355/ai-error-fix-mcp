@@ -3,8 +3,13 @@
   "name": "com.aierrorfix/ai-error-fix",
   "title": "AI Error Fix",
   "description": "Search fixes for errors from AI coding tools, model runners and AI libraries. No login.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://aierrorfix.com/agents",
+  "repository": {
+    "url": "https://github.com/masonwong2355/ai-error-fix-mcp",
+    "source": "github",
+    "id": "1510962533"
+  },
   "remotes": [
     {
       "type": "streamable-http",
